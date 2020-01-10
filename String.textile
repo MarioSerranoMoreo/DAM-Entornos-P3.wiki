@@ -1,0 +1,2 @@
+La mejora 6 debe calcular en un método la longitud del String dado, este método imprimirá el resultado y no devolverá nada.
+La mejora 7 usará el String dado y lo imprimirá en mayúsculas y en minúsculas, no devolverá nada
