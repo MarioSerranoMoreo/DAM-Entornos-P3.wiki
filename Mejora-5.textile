@@ -1,0 +1,1 @@
+En la mejora 5 se deberá calcular el factorial de la variable numero a través de un método, este devolverá una variable llamada resultado con el factorial.
