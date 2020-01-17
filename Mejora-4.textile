@@ -1,0 +1,1 @@
+En la mejora 4 se creara un método que utilizará la variable numero como parámetro, y devolverá un String de Si o No en función de si es primo o no.
