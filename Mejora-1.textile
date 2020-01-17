@@ -1,0 +1,1 @@
+En la mejora 1 se calculara el numero máximo del array, el método devolverá una variable llamada máximo.
