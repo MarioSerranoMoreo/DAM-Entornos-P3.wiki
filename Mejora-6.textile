@@ -1,0 +1,1 @@
+La mejora 6 debe calcular en un método la longitud del String dado, este método imprimirá el resultado y no devolverá nada.
